@@ -11,7 +11,3 @@ The downside of inlining everything is the file size. If you're running the file
 
 
 <br>
-
-# For **Chromebooks** - See [chromeOS.md](methods/chromeOS.md)
-
-
